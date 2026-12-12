@@ -1,29 +1,29 @@
 {
-  "version": "0.2.0",
-  "versionCode": 200,
-  "notes": "首个发行版。",
-  "notes_en": "First release.",
-  "size": 43861701,
-  "sha256": "4042b141c9caabfb8906d1ac5cfab64d424a371f7aefe168ca59165253cc46b9",
+  "version": "0.2.1",
+  "versionCode": 201,
+  "notes": "更换应用图标。",
+  "notes_en": "Updated app icon.",
+  "size": 263814,
+  "sha256": "20e33a251e098494cfa60fa4ad6be03bdf6d3c79945c55fc9cfa2dfa656a998e",
   "apk": {
     "zh": [
       {
         "label": "GH-Proxy 镜像",
-        "url": "https://v4.gh-proxy.org/https://github.com/XKPU/OpenFic-One/releases/download/v0.2.0/OpenFicOne.apk"
+        "url": "https://v4.gh-proxy.org/https://github.com/XKPU/OpenFic-One/releases/download/v0.2.1/OpenFicOne.apk"
       },
       {
         "label": "GitHub Releases",
-        "url": "https://github.com/XKPU/OpenFic-One/releases/download/v0.2.0/OpenFicOne.apk"
+        "url": "https://github.com/XKPU/OpenFic-One/releases/download/v0.2.1/OpenFicOne.apk"
       }
     ],
     "en": [
       {
         "label": "GitHub Releases",
-        "url": "https://github.com/XKPU/OpenFic-One/releases/download/v0.2.0/OpenFicOne.apk"
+        "url": "https://github.com/XKPU/OpenFic-One/releases/download/v0.2.1/OpenFicOne.apk"
       },
       {
         "label": "GH-Proxy Mirror",
-        "url": "https://v4.gh-proxy.org/https://github.com/XKPU/OpenFic-One/releases/download/v0.2.0/OpenFicOne.apk"
+        "url": "https://v4.gh-proxy.org/https://github.com/XKPU/OpenFic-One/releases/download/v0.2.1/OpenFicOne.apk"
       }
     ]
   }
